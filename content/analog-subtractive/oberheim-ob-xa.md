@@ -6,7 +6,7 @@ title: Oberheim OB-Xa
 
 If you want synth brass that sounds like it's taking up the entire room, you're looking for an Oberheim OB-Xa. Dropped in 1980, it ran on Curtis CEM chips that gave it an aggressive, open top end. A lot of analog boards feel dark and mellow, which is cool for background chords, but the OB-Xa punches right to the front of a mix.
 
-![Oberheim OB-Xa front panel](https://media.guitarcenter.com/is/image/MMGS7/000000122207565-00-600x600.jpg)
+![Oberheim OB-Xa front panel](https://www.vintagesynth.com/sites/default/files/2017-05/oberheim_obxa_angle2.jpg)
 
 ## Built-In Stereo Width
 
