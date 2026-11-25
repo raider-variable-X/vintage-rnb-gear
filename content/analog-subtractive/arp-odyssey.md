@@ -19,3 +19,11 @@ Even though it's mostly a mono synth, the Odyssey is actually duophonic meaning 
 3. **Mark III (Black and Orange):** Swapped the pitch knob for pressure-sensitive PPC pads so you could bend notes faster live.
 
 Paired alongside polyphonic chords from a [[analog-subtractive/roland-juno-106 | Roland Juno-106]], the Odyssey gave 90s producers an expressive lead voice that never sounded like a stock workstation preset.
+
+## Owner's Manual & Reference
+
+
+![[arp-odyssey.png]]
+
+
+![[arp-odyssey-manual.pdf]]
