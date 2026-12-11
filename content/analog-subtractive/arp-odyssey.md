@@ -1,5 +1,6 @@
 ---
 title: ARP Odyssey
+date: 2026-11-24
 ---
 
 # ARP Odyssey

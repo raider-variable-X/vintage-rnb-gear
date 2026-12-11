@@ -1,5 +1,6 @@
 ---
 title: Analog & Subtractive Synthesizers
+date: 2026-11-24
 ---
 
 Analog and subtractive synthesizers provided the warm low-end weight, lush stereo pads, and expressive portamento leads that anchored 1990s R&B and hip-hop production.

@@ -1,5 +1,6 @@
 ---
 title: Sequential Circuits Prophet-5
+date: 2026-11-24
 ---
 
 # Sequential Circuits Prophet-5

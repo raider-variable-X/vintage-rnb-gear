@@ -1,5 +1,6 @@
 ---
 title: Minimoog Model D
+date: 2026-11-24
 ---
 
 # Minimoog Model D

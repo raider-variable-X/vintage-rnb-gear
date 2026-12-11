@@ -1,11 +1,10 @@
 ---
-Vintage R&B Gear: Template for Knowledge Base Docs Websites
+Vintage R&B Gear: Vintage R&B Gear Knowledge Base
+date: 2026-11-23
 ---
-## The index page
+## Vintage R&B Gear Landing Page
 
 This is a collection of legendary synthesizers and keyboards that helped shape the iconic R&B sound of the 90's.
-
-%%This is the index page (`content/index.md`) of your knowledge base docs. It serves as the home page for your website.%%
 
 ## Main Categories
 
@@ -16,3 +15,7 @@ This is a collection of legendary synthesizers and keyboards that helped shape t
 - [[electric-pianos/index | Vintage Electric Pianos]]
 
 
+## Site Info
+
+* [[about|About]]
+* [[references|References]]

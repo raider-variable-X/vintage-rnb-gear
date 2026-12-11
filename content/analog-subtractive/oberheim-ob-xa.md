@@ -1,5 +1,6 @@
 ---
 title: Oberheim OB-Xa
+date: 2026-11-25
 ---
 
 # Oberheim OB-Xa

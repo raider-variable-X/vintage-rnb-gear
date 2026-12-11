@@ -1,5 +1,6 @@
 ---
 title: Roland Juno-106
+date: 2026-11-24
 ---
 
 # Roland Juno-106
